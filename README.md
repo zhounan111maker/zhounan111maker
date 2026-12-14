@@ -1,7 +1,6 @@
-# Yipeng Ma
+# Independent Researcher
 
-Undergraduate Student, Yinchuan University of Energy
+Formal boundaries of first-person continuity, observation-limited inference, and cross-substrate transfer.
 
-- Email: 3357424029@qq.com
-- ORCID: 0009-0007-5230-7150
-- GitHub: @zhounan111maker
+- 研究纲领平台：https://zhounan111maker.github.io/experience-flow-program/
+- 全部内容 CC BY 4.0，未提供任何服务、承诺或募资
